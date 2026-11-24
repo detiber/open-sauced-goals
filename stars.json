@@ -1,7 +1,7 @@
 [
   {
     "full_name": "ChazLayyd/Bambu-Lab-Klipper-Conversion",
-    "stargazers_count": 581,
+    "stargazers_count": 582,
     "open_issues_count": 0,
     "forks_count": 13
   },
@@ -13,9 +13,9 @@
   },
   {
     "full_name": "djsime1/awesome-flipperzero",
-    "stargazers_count": 24707,
+    "stargazers_count": 24731,
     "open_issues_count": 18,
-    "forks_count": 1072
+    "forks_count": 1073
   },
   {
     "full_name": "google/addlicense",
@@ -37,8 +37,8 @@
   },
   {
     "full_name": "lima-vm/lima",
-    "stargazers_count": 22410,
-    "open_issues_count": 528,
+    "stargazers_count": 22458,
+    "open_issues_count": 541,
     "forks_count": 1010
   },
   {
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "cert-manager/cert-manager",
-    "stargazers_count": 14164,
-    "open_issues_count": 296,
-    "forks_count": 2499
+    "stargazers_count": 14171,
+    "open_issues_count": 283,
+    "forks_count": 2504
   },
   {
     "full_name": "ibuildthecloud/klum",
@@ -85,7 +85,7 @@
   },
   {
     "full_name": "gizak/termui",
-    "stargazers_count": 13585,
+    "stargazers_count": 13587,
     "open_issues_count": 106,
     "forks_count": 818
   },
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "liquidctl/liquidctl",
-    "stargazers_count": 2707,
+    "stargazers_count": 2708,
     "open_issues_count": 111,
-    "forks_count": 305
+    "forks_count": 306
   },
   {
     "full_name": "frapposelli/dotfiles",
@@ -127,15 +127,15 @@
   },
   {
     "full_name": "jessfraz/dotfiles",
-    "stargazers_count": 3566,
+    "stargazers_count": 3567,
     "open_issues_count": 0,
     "forks_count": 505
   },
   {
     "full_name": "projectcontour/contour",
-    "stargazers_count": 3969,
-    "open_issues_count": 127,
-    "forks_count": 761
+    "stargazers_count": 3970,
+    "open_issues_count": 136,
+    "forks_count": 762
   },
   {
     "full_name": "ksonnet/ksonnet",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "kubernetes-sigs/external-dns",
-    "stargazers_count": 9158,
-    "open_issues_count": 154,
+    "stargazers_count": 9163,
+    "open_issues_count": 151,
     "forks_count": 2961
   }
 ]
