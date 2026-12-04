@@ -1,7 +1,7 @@
 [
   {
     "full_name": "ChazLayyd/Bambu-Lab-Klipper-Conversion",
-    "stargazers_count": 584,
+    "stargazers_count": 585,
     "open_issues_count": 0,
     "forks_count": 14
   },
@@ -13,15 +13,15 @@
   },
   {
     "full_name": "djsime1/awesome-flipperzero",
-    "stargazers_count": 24799,
+    "stargazers_count": 24815,
     "open_issues_count": 18,
-    "forks_count": 1079
+    "forks_count": 1080
   },
   {
     "full_name": "google/addlicense",
     "stargazers_count": 891,
-    "open_issues_count": 62,
-    "forks_count": 197
+    "open_issues_count": 63,
+    "forks_count": 198
   },
   {
     "full_name": "cncf/cloudnativetv",
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "lima-vm/lima",
-    "stargazers_count": 22533,
-    "open_issues_count": 550,
-    "forks_count": 1018
+    "stargazers_count": 22561,
+    "open_issues_count": 561,
+    "forks_count": 1022
   },
   {
     "full_name": "tinkerbell/hook",
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "cert-manager/cert-manager",
-    "stargazers_count": 14185,
-    "open_issues_count": 280,
-    "forks_count": 2515
+    "stargazers_count": 14190,
+    "open_issues_count": 285,
+    "forks_count": 2523
   },
   {
     "full_name": "ibuildthecloud/klum",
@@ -85,7 +85,7 @@
   },
   {
     "full_name": "gizak/termui",
-    "stargazers_count": 13591,
+    "stargazers_count": 13592,
     "open_issues_count": 106,
     "forks_count": 816
   },
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "liquidctl/liquidctl",
-    "stargazers_count": 2716,
+    "stargazers_count": 2717,
     "open_issues_count": 111,
-    "forks_count": 306
+    "forks_count": 307
   },
   {
     "full_name": "frapposelli/dotfiles",
@@ -133,20 +133,20 @@
   },
   {
     "full_name": "projectcontour/contour",
-    "stargazers_count": 3974,
+    "stargazers_count": 3975,
     "open_issues_count": 138,
-    "forks_count": 766
+    "forks_count": 768
   },
   {
     "full_name": "ksonnet/ksonnet",
     "stargazers_count": 1155,
     "open_issues_count": 150,
-    "forks_count": 170
+    "forks_count": 169
   },
   {
     "full_name": "vmware-tanzu/sonobuoy",
     "stargazers_count": 3052,
-    "open_issues_count": 38,
+    "open_issues_count": 35,
     "forks_count": 361
   },
   {
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "kubernetes-sigs/external-dns",
-    "stargazers_count": 9174,
-    "open_issues_count": 154,
-    "forks_count": 2968
+    "stargazers_count": 9176,
+    "open_issues_count": 156,
+    "forks_count": 2966
   }
 ]
