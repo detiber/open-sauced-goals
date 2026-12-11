@@ -1,27 +1,27 @@
 [
   {
     "full_name": "ChazLayyd/Bambu-Lab-Klipper-Conversion",
-    "stargazers_count": 586,
+    "stargazers_count": 587,
     "open_issues_count": 0,
     "forks_count": 14
   },
   {
     "full_name": "coderjojo/creative-profile-readme",
-    "stargazers_count": 3074,
+    "stargazers_count": 3073,
     "open_issues_count": 12,
     "forks_count": 541
   },
   {
     "full_name": "djsime1/awesome-flipperzero",
-    "stargazers_count": 24851,
-    "open_issues_count": 18,
-    "forks_count": 1081
+    "stargazers_count": 24881,
+    "open_issues_count": 19,
+    "forks_count": 1084
   },
   {
     "full_name": "google/addlicense",
     "stargazers_count": 891,
     "open_issues_count": 60,
-    "forks_count": 200
+    "forks_count": 199
   },
   {
     "full_name": "cncf/cloudnativetv",
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "lima-vm/lima",
-    "stargazers_count": 22595,
-    "open_issues_count": 568,
-    "forks_count": 1038
+    "stargazers_count": 22628,
+    "open_issues_count": 579,
+    "forks_count": 1044
   },
   {
     "full_name": "tinkerbell/hook",
@@ -67,8 +67,8 @@
   },
   {
     "full_name": "cert-manager/cert-manager",
-    "stargazers_count": 14197,
-    "open_issues_count": 295,
+    "stargazers_count": 14206,
+    "open_issues_count": 278,
     "forks_count": 2528
   },
   {
@@ -85,7 +85,7 @@
   },
   {
     "full_name": "gizak/termui",
-    "stargazers_count": 13592,
+    "stargazers_count": 13594,
     "open_issues_count": 106,
     "forks_count": 817
   },
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "liquidctl/liquidctl",
-    "stargazers_count": 2719,
-    "open_issues_count": 112,
-    "forks_count": 308
+    "stargazers_count": 2720,
+    "open_issues_count": 114,
+    "forks_count": 312
   },
   {
     "full_name": "frapposelli/dotfiles",
@@ -127,26 +127,26 @@
   },
   {
     "full_name": "jessfraz/dotfiles",
-    "stargazers_count": 3570,
+    "stargazers_count": 3566,
     "open_issues_count": 0,
     "forks_count": 505
   },
   {
     "full_name": "projectcontour/contour",
-    "stargazers_count": 3974,
+    "stargazers_count": 3976,
     "open_issues_count": 143,
-    "forks_count": 761
+    "forks_count": 759
   },
   {
     "full_name": "ksonnet/ksonnet",
-    "stargazers_count": 1154,
+    "stargazers_count": 1155,
     "open_issues_count": 150,
     "forks_count": 169
   },
   {
     "full_name": "vmware-tanzu/sonobuoy",
     "stargazers_count": 3052,
-    "open_issues_count": 34,
+    "open_issues_count": 35,
     "forks_count": 361
   },
   {
@@ -163,7 +163,7 @@
   },
   {
     "full_name": "kubicorn/kubicorn",
-    "stargazers_count": 1678,
+    "stargazers_count": 1679,
     "open_issues_count": 62,
     "forks_count": 190
   },
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "kubernetes-sigs/external-dns",
-    "stargazers_count": 9180,
-    "open_issues_count": 155,
-    "forks_count": 2967
+    "stargazers_count": 9184,
+    "open_issues_count": 158,
+    "forks_count": 2965
   }
 ]
