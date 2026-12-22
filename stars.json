@@ -7,19 +7,19 @@
   },
   {
     "full_name": "coderjojo/creative-profile-readme",
-    "stargazers_count": 3077,
+    "stargazers_count": 3078,
     "open_issues_count": 12,
     "forks_count": 540
   },
   {
     "full_name": "djsime1/awesome-flipperzero",
-    "stargazers_count": 24938,
+    "stargazers_count": 24972,
     "open_issues_count": 20,
-    "forks_count": 1087
+    "forks_count": 1088
   },
   {
     "full_name": "google/addlicense",
-    "stargazers_count": 891,
+    "stargazers_count": 892,
     "open_issues_count": 60,
     "forks_count": 199
   },
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "lima-vm/lima",
-    "stargazers_count": 22688,
-    "open_issues_count": 556,
-    "forks_count": 1053
+    "stargazers_count": 22699,
+    "open_issues_count": 555,
+    "forks_count": 1057
   },
   {
     "full_name": "tinkerbell/hook",
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "cert-manager/cert-manager",
-    "stargazers_count": 14215,
-    "open_issues_count": 275,
-    "forks_count": 2541
+    "stargazers_count": 14222,
+    "open_issues_count": 296,
+    "forks_count": 2552
   },
   {
     "full_name": "ibuildthecloud/klum",
@@ -85,9 +85,9 @@
   },
   {
     "full_name": "gizak/termui",
-    "stargazers_count": 13595,
+    "stargazers_count": 13592,
     "open_issues_count": 106,
-    "forks_count": 818
+    "forks_count": 817
   },
   {
     "full_name": "vmware-archive/cluster-api-upgrade-tool",
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "liquidctl/liquidctl",
-    "stargazers_count": 2718,
-    "open_issues_count": 114,
-    "forks_count": 315
+    "stargazers_count": 2719,
+    "open_issues_count": 115,
+    "forks_count": 312
   },
   {
     "full_name": "frapposelli/dotfiles",
@@ -115,7 +115,7 @@
   },
   {
     "full_name": "ork/mutt-office365",
-    "stargazers_count": 314,
+    "stargazers_count": 313,
     "open_issues_count": 14,
     "forks_count": 53
   },
@@ -127,26 +127,26 @@
   },
   {
     "full_name": "jessfraz/dotfiles",
-    "stargazers_count": 3570,
+    "stargazers_count": 3569,
     "open_issues_count": 0,
-    "forks_count": 506
+    "forks_count": 505
   },
   {
     "full_name": "projectcontour/contour",
-    "stargazers_count": 3977,
-    "open_issues_count": 135,
-    "forks_count": 762
+    "stargazers_count": 3976,
+    "open_issues_count": 130,
+    "forks_count": 751
   },
   {
     "full_name": "ksonnet/ksonnet",
-    "stargazers_count": 1155,
+    "stargazers_count": 1154,
     "open_issues_count": 150,
     "forks_count": 169
   },
   {
     "full_name": "vmware-tanzu/sonobuoy",
     "stargazers_count": 3052,
-    "open_issues_count": 37,
+    "open_issues_count": 38,
     "forks_count": 362
   },
   {
@@ -169,14 +169,14 @@
   },
   {
     "full_name": "CentOS/Calendar",
-    "stargazers_count": 12,
+    "stargazers_count": 13,
     "open_issues_count": 0,
-    "forks_count": 33
+    "forks_count": 34
   },
   {
     "full_name": "kubernetes-sigs/external-dns",
-    "stargazers_count": 9186,
-    "open_issues_count": 168,
-    "forks_count": 2973
+    "stargazers_count": 9191,
+    "open_issues_count": 160,
+    "forks_count": 2974
   }
 ]
