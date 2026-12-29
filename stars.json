@@ -3,23 +3,23 @@
     "full_name": "ChazLayyd/Bambu-Lab-Klipper-Conversion",
     "stargazers_count": 586,
     "open_issues_count": 0,
-    "forks_count": 14
+    "forks_count": 13
   },
   {
     "full_name": "coderjojo/creative-profile-readme",
     "stargazers_count": 3083,
     "open_issues_count": 12,
-    "forks_count": 540
+    "forks_count": 539
   },
   {
     "full_name": "djsime1/awesome-flipperzero",
-    "stargazers_count": 24990,
+    "stargazers_count": 25045,
     "open_issues_count": 22,
-    "forks_count": 1089
+    "forks_count": 1090
   },
   {
     "full_name": "google/addlicense",
-    "stargazers_count": 893,
+    "stargazers_count": 894,
     "open_issues_count": 60,
     "forks_count": 200
   },
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "lima-vm/lima",
-    "stargazers_count": 22723,
-    "open_issues_count": 560,
-    "forks_count": 1061
+    "stargazers_count": 22768,
+    "open_issues_count": 568,
+    "forks_count": 1065
   },
   {
     "full_name": "tinkerbell/hook",
@@ -67,13 +67,13 @@
   },
   {
     "full_name": "cert-manager/cert-manager",
-    "stargazers_count": 14224,
-    "open_issues_count": 293,
-    "forks_count": 2553
+    "stargazers_count": 14231,
+    "open_issues_count": 304,
+    "forks_count": 2563
   },
   {
     "full_name": "ibuildthecloud/klum",
-    "stargazers_count": 307,
+    "stargazers_count": 306,
     "open_issues_count": 6,
     "forks_count": 22
   },
@@ -85,9 +85,9 @@
   },
   {
     "full_name": "gizak/termui",
-    "stargazers_count": 13589,
-    "open_issues_count": 106,
-    "forks_count": 817
+    "stargazers_count": 13591,
+    "open_issues_count": 61,
+    "forks_count": 818
   },
   {
     "full_name": "vmware-archive/cluster-api-upgrade-tool",
@@ -103,7 +103,7 @@
   },
   {
     "full_name": "liquidctl/liquidctl",
-    "stargazers_count": 2721,
+    "stargazers_count": 2720,
     "open_issues_count": 115,
     "forks_count": 311
   },
@@ -121,20 +121,20 @@
   },
   {
     "full_name": "twosigma/marbles",
-    "stargazers_count": 156,
+    "stargazers_count": 155,
     "open_issues_count": 24,
     "forks_count": 21
   },
   {
     "full_name": "jessfraz/dotfiles",
-    "stargazers_count": 3570,
+    "stargazers_count": 3572,
     "open_issues_count": 0,
     "forks_count": 505
   },
   {
     "full_name": "projectcontour/contour",
     "stargazers_count": 3976,
-    "open_issues_count": 132,
+    "open_issues_count": 144,
     "forks_count": 751
   },
   {
@@ -176,7 +176,7 @@
   {
     "full_name": "kubernetes-sigs/external-dns",
     "stargazers_count": 9193,
-    "open_issues_count": 171,
-    "forks_count": 2975
+    "open_issues_count": 177,
+    "forks_count": 2979
   }
 ]
